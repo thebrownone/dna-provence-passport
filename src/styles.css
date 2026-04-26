@@ -544,6 +544,131 @@ dd {
   min-height: 420px;
 }
 
+.demo-layout-wide {
+  grid-template-columns: minmax(0, 1.08fr) minmax(360px, 0.92fr);
+}
+
+.demo-scenario-panel {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+}
+
+.about-demo-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid rgba(177, 225, 213, 0.16);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.about-demo-card svg {
+  color: #7de2ca;
+}
+
+.about-demo-card strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #f5fffb;
+}
+
+.about-demo-card p {
+  color: #a9cbc2;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.scenario-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.scenario-card {
+  display: grid;
+  min-height: 178px;
+  align-content: start;
+  gap: 10px;
+  border: 1px solid rgba(177, 225, 213, 0.16);
+  border-radius: 8px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  color: #e8fff8;
+  text-align: left;
+}
+
+.scenario-card.active,
+.scenario-card:hover {
+  transform: translateY(-1px);
+}
+
+.scenario-card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.scenario-card strong {
+  color: #f5fffb;
+}
+
+.scenario-card p {
+  color: #a9cbc2;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.scenario-verified svg {
+  color: #96f4bd;
+}
+
+.scenario-modified svg {
+  color: #ff9aac;
+}
+
+.scenario-unsigned svg,
+.scenario-unknown svg {
+  color: #ffd78c;
+}
+
+.scenario-verified.active,
+.scenario-verified:hover {
+  border-color: rgba(70, 211, 137, 0.48);
+  background: rgba(70, 211, 137, 0.08);
+}
+
+.scenario-modified.active,
+.scenario-modified:hover {
+  border-color: rgba(255, 92, 117, 0.55);
+  background: rgba(255, 92, 117, 0.08);
+}
+
+.scenario-unsigned.active,
+.scenario-unsigned:hover,
+.scenario-unknown.active,
+.scenario-unknown:hover {
+  border-color: rgba(242, 184, 82, 0.5);
+  background: rgba(242, 184, 82, 0.08);
+}
+
+.sequence-preview-panel {
+  min-height: 0;
+}
+
+.sequence-preview-panel pre {
+  max-height: 190px;
+  margin: 12px 0 0;
+  overflow: auto;
+  white-space: pre-wrap;
+  color: #ddfff7;
+  font-family: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
 @media (max-width: 860px) {
   main {
     width: min(100vw - 22px, 1180px);
@@ -562,7 +687,8 @@ dd {
   }
 
   .form-grid,
-  .certificate-grid {
+  .certificate-grid,
+  .scenario-card-grid {
     grid-template-columns: 1fr;
   }
 }
